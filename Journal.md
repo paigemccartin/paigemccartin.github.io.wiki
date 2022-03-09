@@ -1,5 +1,5 @@
 ### Week 0
-#### 5.1-5.2 notes 
+#### 5.1-5.2 notes questions
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
 Three benefits to computing are growing your knowledge, technology, and communication. Computing can become a distraction from the real world. This distraction causes people to lose interest in things in their everyday lives and focus more on the simulations/games. Also if you spend more time on devices it can strain your eyes. One that happens often to teens use computing for social media. This leads to bigger issues of insecurities and comparing yourself to someone online. 
 
