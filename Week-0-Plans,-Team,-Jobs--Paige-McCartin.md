@@ -15,8 +15,10 @@ Duplicates the code but changes how I want the "barrel" to look. Each "ship" tha
 
 
 [Replit menu](https://replit.com/@PaigeMcCartin/menulab#main.py)
-<br/>
-![Screen Shot 2022-03-13 at 8 58 57 PM](https://user-images.githubusercontent.com/89223526/158103155-ccf47fa1-5d75-4b69-a011-520798adc4a8.png)
+<br/
+![Screen Shot 2022-03-13 at 9 05 50 PM](https://user-images.githubusercontent.com/89223526/158242015-2a819b0a-2507-4d39-a497-844e231fd97c.png)
+>
+
 <- Swap function 
 
 ### 5.1-5.2 notes
