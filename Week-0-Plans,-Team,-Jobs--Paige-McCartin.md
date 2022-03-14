@@ -8,7 +8,8 @@ Team Roles described, Project Owner or Sponsor described, Scrum Board started
 
 Video of working animation:
 https://user-images.githubusercontent.com/89223526/158102350-911aa5a5-9242-4617-89d8-bb43992aea8c.mov
-![Screen Shot 2022-03-13 at 8 58 57 PM](https://user-images.githubusercontent.com/89223526/158102892-9ffa1cbf-7790-4d1b-863f-9300603630e8.png)
+<br/>
+![code](https://user-images.githubusercontent.com/89223526/158102892-9ffa1cbf-7790-4d1b-863f-9300603630e8.png)
 
 
 <br/>
