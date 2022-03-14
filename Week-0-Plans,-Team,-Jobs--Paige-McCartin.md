@@ -18,7 +18,7 @@ Duplicates the code but changes how I want the "barrel" to look. Each "ship" tha
 <br/>
 ![Screen Shot 2022-03-13 at 9 05 50 PM](https://user-images.githubusercontent.com/89223526/158242015-2a819b0a-2507-4d39-a497-844e231fd97c.png)
 
-<- Swap function 
+^ Swap function 
 
 ### 5.1-5.2 notes
 1. Come up with three of your own Beneficial and corresponding Harmful Effects of Computing
