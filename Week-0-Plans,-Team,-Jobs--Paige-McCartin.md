@@ -18,3 +18,5 @@ Duplicates the code but changes how I want the "barrel" to look. Each "ship" tha
 <br/>
 ![Screen Shot 2022-03-13 at 8 58 57 PM](https://user-images.githubusercontent.com/89223526/158103155-ccf47fa1-5d75-4b69-a011-520798adc4a8.png)
 <- Swap function 
+
+### 5.1-5.2 notes
