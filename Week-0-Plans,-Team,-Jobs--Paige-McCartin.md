@@ -34,3 +34,5 @@ Something at Del Norte one can do is when you are in a classroom and see that an
 
 5. Is paper or red tape blocking digital empowerment? Are there such barriers at Del Norte? Elsewhere?
 There is a lot of red tape blocking digital empowerment. Not every school and household are able to afford digital devices. This creates a huge divide between communities that have access and those that do not. At Del Norte, the school blocks a lot of websites that could potentially have educational services to them. This blocks digital empowerment because it doesn’t allow students to certain websites that could have furthered their education. 
+
+### [Link to Create Task information](https://github.com/nadirahaddach/4Gs/wiki/Paige's-Create-Task)
