@@ -13,5 +13,5 @@ https://user-images.githubusercontent.com/89223526/158102350-911aa5a5-9242-4617-
 <br/>
 Duplicates the code but changes how I want the "barrel" to look. Each "ship" that was defined is changed and some dashes are added. 
 
-<br/>
+
 [Replit menu](https://replit.com/@PaigeMcCartin/menulab#main.py)
