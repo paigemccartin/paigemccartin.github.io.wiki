@@ -5,5 +5,9 @@ Team Roles described, Project Owner or Sponsor described, Scrum Board started
 ### Mini Labs
 
 [Replit animation](https://replit.com/@PaigeMcCartin/menu-challenge#main.py)
+
+https://user-images.githubusercontent.com/89223526/158102350-911aa5a5-9242-4617-89d8-bb43992aea8c.mov
+
+
 <br/>
 [Replit menu](https://replit.com/@PaigeMcCartin/menulab#main.py)
